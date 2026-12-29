@@ -41,7 +41,7 @@ set(RETRO_FILES
 	RSDKv2/Userdata.cpp
 	RSDKv2/Video.cpp
 )
-
+# TEST
 if(NOT PLATFORM)
     if(WIN32) # THIS ASSUMES VCPKG OR SOURCES !!!!!!!
         set(PLATFORM "Windows" CACHE STRING "The platform to compile for.")
