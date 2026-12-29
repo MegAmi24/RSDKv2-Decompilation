@@ -5,6 +5,8 @@ on:
       - .github/workflows/build.yml
     types:
       - opened
+      - reopened
+      - synchronize
 
 env:
   PR_NUMBER: ${{ github.event.number }}
