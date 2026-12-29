@@ -8,12 +8,14 @@ on:
 
 env:
   PR_NUMBER: ${{ github.event.number }}
+  GH_TOKEN: ${{ github.token }}
 
 jobs:
   close-pr:
     runs-on: ubuntu-latest
     permissions:
       issues: write
+      pull-requests: write
     steps:
       - name: Add label
         run: gh pr edit "$PR_NUMBER" --add-label invalid
